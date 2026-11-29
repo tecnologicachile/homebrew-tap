@@ -1,20 +1,20 @@
 class MailMcp < Formula
   desc "Email MCP server for AI agents over IMAP, SMTP, Microsoft Graph and EWS"
   homepage "https://mail-mcp.tecnologicachile.cl/"
-  version "0.7.2"
+  version "0.7.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/tecnologicachile/mail-mcp/releases/download/v0.7.2/mail-mcp-aarch64-apple-darwin.tar.xz"
-      sha256 "9199079553b9250e7a731e0f9013d76b42451656afd89c79dc22597586c5432b"
+      url "https://github.com/tecnologicachile/mail-mcp/releases/download/v0.7.3/mail-mcp-aarch64-apple-darwin.tar.xz"
+      sha256 "07fb04c334da87da49984325a56cdb64f42560de89edc0ac2e2804b167a48b29"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tecnologicachile/mail-mcp/releases/download/v0.7.2/mail-mcp-x86_64-apple-darwin.tar.xz"
-      sha256 "450c5c52514ace49df486511a3ce33d68348f037f47dc10e0cd5ad6e100422b6"
+      url "https://github.com/tecnologicachile/mail-mcp/releases/download/v0.7.3/mail-mcp-x86_64-apple-darwin.tar.xz"
+      sha256 "f76738ed9dcbd5eea0ff5fe48fdc6567f146e8b1598221a670e9956c9a985c42"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/tecnologicachile/mail-mcp/releases/download/v0.7.2/mail-mcp-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "d3e56a36a7f4bc842afa87f4c44910fdc6ce1fa766bc7d5db3f264818380e577"
+    url "https://github.com/tecnologicachile/mail-mcp/releases/download/v0.7.3/mail-mcp-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "73fb8ce4f35c64d7ce2dd2f88b9ffcb47946cb12d37b5322f3ce972c0bf245ae"
   end
   license "MIT"
 
